@@ -80,11 +80,11 @@ window.STORE_AUDIT_SUMMARY_BY_MONTH = {
     "other": 0
   },
   "11月": {
-    "total": 201,
-    "qualified": 105,
-    "unqualified": 72,
-    "uncertain": 24,
-    "valid": 177,
+    "total": 906,
+    "qualified": 364,
+    "unqualified": 405,
+    "uncertain": 137,
+    "valid": 769,
     "other": 0
   }
 };

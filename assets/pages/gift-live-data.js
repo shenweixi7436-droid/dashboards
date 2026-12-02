@@ -1,7 +1,7 @@
-// 自动生成自 build_gift_anomaly_dashboard.py（2026-11-30 09:56:47）
+// 自动生成自 build_gift_anomaly_dashboard.py（2026-12-02 11:53:06）
 window.GIFT_LIVE_DATA = {
   "source": "费用分析-样品及活动.xlsx",
-  "generatedAt": "2026-11-30 09:56:47",
+  "generatedAt": "2026-12-02 11:53:06",
   "t1Month": "9月",
   "activity": {
     "monthly": {

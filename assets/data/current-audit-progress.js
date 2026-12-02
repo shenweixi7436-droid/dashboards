@@ -1,5 +1,5 @@
 window.CURRENT_AUDIT_PROGRESS = {
-  "month": "11月",
+  "month": "12月",
   "rows": [
     {
       "province": "黑龙江",

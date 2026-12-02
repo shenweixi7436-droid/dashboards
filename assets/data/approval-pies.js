@@ -786,54 +786,62 @@ window.APPROVAL_PIES_BY_MONTH = {
   },
   "11月": {
     "month": "11月",
-    "total": 393,
-    "qualified": 363,
-    "unqualified": 30,
-    "rate": 92.4,
+    "total": 699,
+    "qualified": 633,
+    "unqualified": 66,
+    "rate": 90.6,
     "issues": [
       {
-        "name": "着装不规范",
-        "value": 13
-      },
-      {
         "name": "流程不合规",
-        "value": 12
+        "value": 31
       },
       {
-        "name": "虚假",
-        "value": 3
+        "name": "着装不规范",
+        "value": 28
+      },
+      {
+        "name": "未使用今日水印相机",
+        "value": 4
       }
     ],
     "dressIssues": [
       {
         "name": "口罩",
-        "value": 5
+        "value": 12
       },
       {
         "name": "帽子",
-        "value": 4
+        "value": 10
       },
       {
         "name": "口罩,帽子",
+        "value": 3
+      },
+      {
+        "name": "帽子,口罩",
         "value": 2
       },
       {
         "name": "帽子,围裙,口罩",
-        "value": 1
-      },
-      {
-        "name": "帽子,口罩",
         "value": 1
       }
     ],
     "provinceIssues": [
       {
         "province": "川渝藏大区",
-        "value": 12
+        "value": 18
       },
       {
         "province": "山东省区",
-        "value": 8
+        "value": 16
+      },
+      {
+        "province": "福建省区",
+        "value": 14
+      },
+      {
+        "province": "浙江省区",
+        "value": 4
       },
       {
         "province": "河南省区",
@@ -844,19 +852,27 @@ window.APPROVAL_PIES_BY_MONTH = {
         "value": 2
       },
       {
+        "province": "江苏省区",
+        "value": 2
+      },
+      {
         "province": "西北大区",
         "value": 2
       },
       {
-        "province": "浙江省区",
-        "value": 1
-      },
-      {
-        "province": "江苏省区",
-        "value": 1
+        "province": "广东省区",
+        "value": 2
       },
       {
         "province": "安徽省区",
+        "value": 1
+      },
+      {
+        "province": "湖北省区",
+        "value": 1
+      },
+      {
+        "province": "云南省区",
         "value": 1
       }
     ]
@@ -887,79 +903,27 @@ window.APPROVAL_PIES_BY_MONTH = {
     ]
   }
 };
-window.APPROVAL_PIES = window.APPROVAL_PIES_BY_MONTH[window.MAIN_SELECTED_MONTH || "11月"] || {
-  "month": "11月",
-  "total": 393,
-  "qualified": 363,
-  "unqualified": 30,
-  "rate": 92.4,
+window.APPROVAL_PIES = window.APPROVAL_PIES_BY_MONTH[window.MAIN_SELECTED_MONTH || "12月"] || {
+  "month": "12月",
+  "total": 1,
+  "qualified": 0,
+  "unqualified": 1,
+  "rate": 0.0,
   "issues": [
     {
-      "name": "着装不规范",
-      "value": 13
-    },
-    {
-      "name": "流程不合规",
-      "value": 12
-    },
-    {
       "name": "虚假",
-      "value": 3
+      "value": 1
     }
   ],
   "dressIssues": [
     {
-      "name": "口罩",
-      "value": 5
-    },
-    {
-      "name": "帽子",
-      "value": 4
-    },
-    {
-      "name": "口罩,帽子",
-      "value": 2
-    },
-    {
-      "name": "帽子,围裙,口罩",
-      "value": 1
-    },
-    {
-      "name": "帽子,口罩",
+      "name": "修改水印时间",
       "value": 1
     }
   ],
   "provinceIssues": [
     {
-      "province": "川渝藏大区",
-      "value": 12
-    },
-    {
-      "province": "山东省区",
-      "value": 8
-    },
-    {
-      "province": "河南省区",
-      "value": 3
-    },
-    {
-      "province": "江西省区",
-      "value": 2
-    },
-    {
-      "province": "西北大区",
-      "value": 2
-    },
-    {
-      "province": "浙江省区",
-      "value": 1
-    },
-    {
-      "province": "江苏省区",
-      "value": 1
-    },
-    {
-      "province": "安徽省区",
+      "province": "河北省区",
       "value": 1
     }
   ]

@@ -20424,33 +20424,33 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
   "11月": {
     "month": "11月",
     "source": "市场稽核部重点工作.xlsx / 市场秩序治理",
-    "caseCount": 116,
-    "customerCount": 139,
-    "lockedCustomerCount": 16,
+    "caseCount": 150,
+    "customerCount": 226,
+    "lockedCustomerCount": 30,
     "punishCount": 0,
-    "internalCount": 16,
-    "unverifiedCount": 100,
+    "internalCount": 30,
+    "unverifiedCount": 121,
     "otherNotes": [],
     "provinceRank": [
       {
         "name": "河南",
-        "count": 30
+        "count": 35
       },
       {
         "name": "安徽",
-        "count": 21
+        "count": 28
       },
       {
         "name": "河北",
-        "count": 19
-      },
-      {
-        "name": "湖北",
-        "count": 11
+        "count": 26
       },
       {
         "name": "山东",
-        "count": 8
+        "count": 13
+      },
+      {
+        "name": "湖北",
+        "count": 13
       },
       {
         "name": "云南",
@@ -20458,6 +20458,14 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
       },
       {
         "name": "天津",
+        "count": 4
+      },
+      {
+        "name": "山西",
+        "count": 3
+      },
+      {
+        "name": "广西",
         "count": 3
       },
       {
@@ -20473,7 +20481,11 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 2
       },
       {
-        "name": "山西",
+        "name": "广东",
+        "count": 2
+      },
+      {
+        "name": "江西",
         "count": 2
       },
       {
@@ -20481,12 +20493,12 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 2
       },
       {
-        "name": "广东",
-        "count": 1
+        "name": "重庆",
+        "count": 2
       },
       {
-        "name": "广西",
-        "count": 1
+        "name": "陕西",
+        "count": 2
       },
       {
         "name": "新疆",
@@ -20501,49 +20513,117 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
-        "name": "重庆",
-        "count": 1
-      },
-      {
-        "name": "陕西",
-        "count": 1
-      },
-      {
         "name": "黑龙江",
         "count": 1
       }
     ],
     "customerRank": [
       {
-        "name": "线下-唐山天地乐食品有限公司",
-        "count": 5
-      },
-      {
-        "name": "线下-尉氏县森林果果商贸有限公司",
-        "count": 4
-      },
-      {
-        "name": "线下-聊城文聪食品有限公司",
-        "count": 4
-      },
-      {
         "name": "线下-河南妙口福食品有限公司",
-        "count": 3
-      },
-      {
-        "name": "线下-河南省灵珠哪吒供应链管理有限公司",
-        "count": 3
+        "count": 9
       },
       {
         "name": "线下-河南良麟食品有限公司",
-        "count": 3
+        "count": 8
+      },
+      {
+        "name": "线下-尉氏县森林果果商贸有限公司",
+        "count": 7
+      },
+      {
+        "name": "线下-河南华世食品有限公司",
+        "count": 7
+      },
+      {
+        "name": "线下-陕西好食汇冷链食品有限公司",
+        "count": 7
+      },
+      {
+        "name": "线下-唐山天地乐食品有限公司",
+        "count": 6
+      },
+      {
+        "name": "线下-聊城文聪食品有限公司",
+        "count": 6
+      },
+      {
+        "name": "线下-山西荷美斯食品科技有限公司",
+        "count": 5
+      },
+      {
+        "name": "线下-河南省灵珠哪吒供应链管理有限公司",
+        "count": 5
+      },
+      {
+        "name": "线下-徐州市悦新供应链管理有限公司",
+        "count": 4
+      },
+      {
+        "name": "线下-济南联美食品有限公司",
+        "count": 4
+      },
+      {
+        "name": "线下-蚌埠市鑫仑商贸有限公司",
+        "count": 4
       },
       {
         "name": "线下-长沙红欢喜供应链管理有限公司",
+        "count": 4
+      },
+      {
+        "name": "线下-阜阳市唐程商贸有限公司",
+        "count": 4
+      },
+      {
+        "name": "线下-阜阳市新利大商贸有限公司",
+        "count": 4
+      },
+      {
+        "name": "线下-天津鸿熙优选科技有限公司",
+        "count": 3
+      },
+      {
+        "name": "线下-怀远县永泰商贸有限公司",
+        "count": 3
+      },
+      {
+        "name": "线下-永城市瑞和商贸有限公司",
+        "count": 3
+      },
+      {
+        "name": "线下-石家庄伯利恒商贸有限公司",
+        "count": 3
+      },
+      {
+        "name": "线下-石家庄驰兴食品有限责任公司",
+        "count": 3
+      },
+      {
+        "name": "线下-美顺食品经营部",
+        "count": 3
+      },
+      {
+        "name": "线下-聊城市可达商贸有限公司",
+        "count": 3
+      },
+      {
+        "name": "线下-陕西领鲜优怡供应链有限公司",
+        "count": 3
+      },
+      {
+        "name": "线下-项城市雪腾商贸有限公司",
+        "count": 3
+      },
+      {
+        "name": "线下-鹿邑县华旭鸿商贸有限公司",
         "count": 3
       },
       {
         "name": "线下-乌鲁木齐厨士邦商贸有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-保定市锦禾晟供应链管理有限公司",
         "count": 2
       },
       {
@@ -20555,7 +20635,19 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 2
       },
       {
-        "name": "线下-天津鸿熙优选科技有限公司",
+        "name": "线下-北京雪霖声泽商贸有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-吉林省龙鹏经贸有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-商丘沅博商贸有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-商丘骐铄商贸有限公司",
         "count": 2
       },
       {
@@ -20563,11 +20655,19 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 2
       },
       {
+        "name": "线下-宣城市众恒商贸有限公司",
+        "count": 2
+      },
+      {
         "name": "线下-宿州汉中商贸有限公司",
         "count": 2
       },
       {
-        "name": "线下-山西荷美斯食品科技有限公司",
+        "name": "线下-山东鲁味臻鲜供应链有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-山西鸿财润冷冻食品有限公司",
         "count": 2
       },
       {
@@ -20575,11 +20675,15 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 2
       },
       {
-        "name": "线下-徐州市悦新供应链管理有限公司",
+        "name": "线下-德州市聚旺德水产有限公司",
         "count": 2
       },
       {
-        "name": "线下-德州市聚旺德水产有限公司",
+        "name": "线下-德州银星商贸有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-恩施州东杜商贸有限责任公司",
         "count": 2
       },
       {
@@ -20587,7 +20691,15 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 2
       },
       {
+        "name": "线下-承德市坤丰商贸有限公司",
+        "count": 2
+      },
+      {
         "name": "线下-新疆开利尔商贸有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-新郑市朋哥小吃服务店",
         "count": 2
       },
       {
@@ -20599,11 +20711,19 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 2
       },
       {
+        "name": "线下-武汉汇鑫莱食品有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-沈阳浚恒贸易有限公司",
+        "count": 2
+      },
+      {
         "name": "线下-沧州新阿奇商贸有限公司",
         "count": 2
       },
       {
-        "name": "线下-河南华世食品有限公司",
+        "name": "线下-河南建业供应链有限公司",
         "count": 2
       },
       {
@@ -20611,7 +20731,15 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 2
       },
       {
+        "name": "线下-济南禧悦食品有限公司",
+        "count": 2
+      },
+      {
         "name": "线下-淮北聚江商贸有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-淮南市淮洋商贸有限公司",
         "count": 2
       },
       {
@@ -20619,7 +20747,11 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 2
       },
       {
-        "name": "线下-石家庄伯利恒商贸有限公司",
+        "name": "线下-潍坊惠海商贸有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-睢宁冰凌商贸有限公司",
         "count": 2
       },
       {
@@ -20627,23 +20759,55 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 2
       },
       {
-        "name": "线下-石家庄驰兴食品有限责任公司",
-        "count": 2
-      },
-      {
-        "name": "线下-美顺食品经营部",
-        "count": 2
-      },
-      {
-        "name": "线下-聊城市可达商贸有限公司",
-        "count": 2
-      },
-      {
         "name": "线下-菏泽隆驰商贸有限公司",
         "count": 2
       },
       {
-        "name": "线下-阜阳市新利大商贸有限公司",
+        "name": "线下-蚌埠市优旺食品有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-蚌埠市淮上区帖雁南食品商行",
+        "count": 2
+      },
+      {
+        "name": "线下-衡水开隆食品商贸有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-西安众志食品有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-西平县冰鑫商贸有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-许昌豫茂源食品有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-郑州市中原区坤坤食品商行",
+        "count": 2
+      },
+      {
+        "name": "线下-郓城三九冷饮",
+        "count": 2
+      },
+      {
+        "name": "线下-重庆市乡阿姨食品有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-霸州市汇川商贸有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-霸州市百嘉德商贸有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-靖边县柏衍食品有限公司",
         "count": 2
       },
       {
@@ -20651,11 +20815,27 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 2
       },
       {
+        "name": "线下-魏县朱姐速冻食品配送中心",
+        "count": 2
+      },
+      {
+        "name": "线下-鸡泽县铄钎商贸有限公司",
+        "count": 2
+      },
+      {
+        "name": "线下-万州区赚钱钱冷冻食品经营部",
+        "count": 1
+      },
+      {
         "name": "线下-三门峡市帝康食品有限公司",
         "count": 1
       },
       {
         "name": "线下-上海熙华食品有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-东营安储食品有限公司",
         "count": 1
       },
       {
@@ -20667,11 +20847,27 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
+        "name": "线下-临颖县实诚冻品商行",
+        "count": 1
+      },
+      {
         "name": "线下-乌鲁木齐福星海贸易发展有限公司",
         "count": 1
       },
       {
         "name": "线下-乌鲁木齐金百城商贸有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-九江市食之道冷链供应链有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-云南中英食品有限责任公司",
+        "count": 1
+      },
+      {
+        "name": "线下-云南汇鲜园商贸有限公司",
         "count": 1
       },
       {
@@ -20687,11 +20883,23 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
+        "name": "线下-佛山市御三千食品贸易有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-佳木斯市鼎顺源食品有限公司",
+        "count": 1
+      },
+      {
         "name": "线下-保定市徐水区东浩调料店",
         "count": 1
       },
       {
-        "name": "线下-保定市锦禾晟供应链管理有限公司",
+        "name": "线下-信阳市浉河区鸿源食品销售店",
+        "count": 1
+      },
+      {
+        "name": "线下-僖舜（南京）食品供应链管理有限公司",
         "count": 1
       },
       {
@@ -20723,7 +20931,15 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
+        "name": "线下-北京九州鲜冻商贸有限公司",
+        "count": 1
+      },
+      {
         "name": "线下-北京合众创势商贸有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-北京慧康妮安商贸有限公司",
         "count": 1
       },
       {
@@ -20735,7 +20951,7 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
-        "name": "线下-北京雪霖声泽商贸有限公司",
+        "name": "线下-北镇市鑫鼎峰速冻食品有限公司",
         "count": 1
       },
       {
@@ -20747,7 +20963,7 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
-        "name": "线下-吉林省龙鹏经贸有限公司",
+        "name": "线下-合肥市勤禾兴商贸有限责任公司",
         "count": 1
       },
       {
@@ -20755,15 +20971,31 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
-        "name": "线下-商丘沅博商贸有限公司",
-        "count": 1
-      },
-      {
-        "name": "线下-商丘骐铄商贸有限公司",
+        "name": "线下-哈尔滨兆鑫商贸有限责任公司",
         "count": 1
       },
       {
         "name": "线下-嘉峪关开心乐冷冻食品有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-嘉恒商贸有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-坤洺（青岛）供应链管理有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-大名县晟森水果店",
+        "count": 1
+      },
+      {
+        "name": "线下-大理市丰圆商贸有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-天津开发区尚源商贸有限公司",
         "count": 1
       },
       {
@@ -20791,7 +21023,7 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
-        "name": "线下-山西鸿财润冷冻食品有限公司",
+        "name": "线下-广州市嵘笙贸易有限公司",
         "count": 1
       },
       {
@@ -20799,7 +21031,15 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
+        "name": "线下-广西南宁绿态行商贸有限公司",
+        "count": 1
+      },
+      {
         "name": "线下-开封市祥符区兴隆森成食品店",
+        "count": 1
+      },
+      {
+        "name": "线下-开州区众浩食品经营部",
         "count": 1
       },
       {
@@ -20811,19 +21051,7 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
-        "name": "线下-德州银星商贸有限公司",
-        "count": 1
-      },
-      {
-        "name": "线下-恩施州东杜商贸有限责任公司",
-        "count": 1
-      },
-      {
         "name": "线下-房县鸿顺水产有限公司",
-        "count": 1
-      },
-      {
-        "name": "线下-承德市坤丰商贸有限公司",
         "count": 1
       },
       {
@@ -20835,11 +21063,11 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
-        "name": "线下-新疆同盛源优选电子商务有限公司",
+        "name": "线下-文山市博安商贸有限公司",
         "count": 1
       },
       {
-        "name": "线下-新郑市朋哥小吃服务店",
+        "name": "线下-新疆同盛源优选电子商务有限公司",
         "count": 1
       },
       {
@@ -20855,11 +21083,19 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
+        "name": "线下-柘城县可鑫商贸有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-桐柏金隆冷食",
+        "count": 1
+      },
+      {
         "name": "线下-武威昱晔商贸有限公司",
         "count": 1
       },
       {
-        "name": "线下-武汉汇鑫莱食品有限公司",
+        "name": "线下-武汉正弈博达商贸有限公司",
         "count": 1
       },
       {
@@ -20867,7 +21103,19 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
+        "name": "线下-江苏瑞德翔食品有限公司",
+        "count": 1
+      },
+      {
         "name": "线下-江西奥丝思贸易有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-沈阳天之兰商贸有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-沈阳奇享食品有限公司",
         "count": 1
       },
       {
@@ -20875,19 +21123,35 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
-        "name": "线下-河南建业供应链有限公司",
+        "name": "线下-河北三尺鲜商贸有限公司",
         "count": 1
       },
       {
-        "name": "线下-济南禧悦食品有限公司",
+        "name": "线下-河南云派商贸有限公司",
         "count": 1
       },
       {
-        "name": "线下-济南联美食品有限公司",
+        "name": "线下-河南寻味兽科技有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-洛阳北斗商贸有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-洛阳统菜鲜生供应链管理有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-济宁哥俩商贸有限公司",
         "count": 1
       },
       {
         "name": "线下-济宁市兖州区畅硕商贸有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-海城市源嘉添商贸有限公司",
         "count": 1
       },
       {
@@ -20903,6 +21167,10 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
+        "name": "线下-淮南芳振食品有限责任公司",
+        "count": 1
+      },
+      {
         "name": "线下-湖北嘉福盛冷链食品有限公司",
         "count": 1
       },
@@ -20915,15 +21183,15 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
-        "name": "线下-潍坊惠海商贸有限公司",
-        "count": 1
-      },
-      {
         "name": "线下-潍坊王氏兄弟商贸有限公司",
         "count": 1
       },
       {
         "name": "线下-潍坊程祥商贸有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-潼南区七琪冷冻食品批发部",
         "count": 1
       },
       {
@@ -20943,6 +21211,14 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
+        "name": "线下-石家庄凯华网络科技有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-石家庄市鑫品源贸易有限公司",
+        "count": 1
+      },
+      {
         "name": "线下-秦皇岛福亿食品有限责任公司",
         "count": 1
       },
@@ -20951,7 +21227,23 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
+        "name": "线下-红河佳美优品商贸有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-英德市广盛冷冻食品贸易有限责任公司",
+        "count": 1
+      },
+      {
+        "name": "线下-茂名天富贸易有限公司",
+        "count": 1
+      },
+      {
         "name": "线下-荆州市泰源商贸有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-荥阳市新妍食品商行",
         "count": 1
       },
       {
@@ -20959,7 +21251,15 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
+        "name": "线下-菏泽市永生食品有限公司",
+        "count": 1
+      },
+      {
         "name": "线下-菏泽欣飞腾食品有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-菏泽鲁西新区韩虎勤食品经营部",
         "count": 1
       },
       {
@@ -20967,23 +21267,31 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
-        "name": "线下-蚌埠市鑫仑商贸有限公司",
+        "name": "线下-虞城县传恩速冻食品经营店",
         "count": 1
       },
       {
-        "name": "线下-衡水开隆食品商贸有限公司",
+        "name": "线下-衡阳三全商贸有限公司",
         "count": 1
       },
       {
-        "name": "线下-西平县冰鑫商贸有限公司",
+        "name": "线下-袁州区城西冻感时代冻品批发行",
         "count": 1
       },
       {
-        "name": "线下-许昌豫茂源食品有限公司",
+        "name": "线下-西安嘉通食品有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-西安沃兴源商贸有限公司",
         "count": 1
       },
       {
         "name": "线下-赣州冰源贸易有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-连云港飞荣农副产品配送有限公司",
         "count": 1
       },
       {
@@ -20995,6 +21303,10 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
+        "name": "线下-邯郸市复兴区嘉尚贸易有限公司",
+        "count": 1
+      },
+      {
         "name": "线下-邯郸市昊坛贸易有限公司",
         "count": 1
       },
@@ -21003,7 +21315,7 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
-        "name": "线下-郓城三九冷饮",
+        "name": "线下-郑州佳特商贸有限公司",
         "count": 1
       },
       {
@@ -21011,7 +21323,35 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
+        "name": "线下-重庆全辉冷冻食品有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-重庆哈亿电子商务有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-重庆巴音塔拉冷食品有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-重庆春初商贸有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-重庆聚多福商贸有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-重庆鑫帆宸贸易有限公司",
+        "count": 1
+      },
+      {
         "name": "线下-重庆骆乐雪商贸有限公司",
+        "count": 1
+      },
+      {
+        "name": "线下-银川鸿泰润泽食品有限公司",
         "count": 1
       },
       {
@@ -21019,19 +21359,27 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
+        "name": "线下-阜南县小丽冷冻食品批发部",
+        "count": 1
+      },
+      {
+        "name": "线下-阜阳市盒马食品有限公司",
+        "count": 1
+      },
+      {
         "name": "线下-阳新县三兴商贸有限公司",
         "count": 1
       },
       {
-        "name": "线下-陕西好食汇冷链食品有限公司",
+        "name": "线下-陕西泉泰源供应链有限公司",
         "count": 1
       },
       {
-        "name": "线下-陕西领鲜优怡供应链有限公司",
+        "name": "线下-陕西泉立食品有限公司",
         "count": 1
       },
       {
-        "name": "线下-霸州市汇川商贸有限公司",
+        "name": "线下-霍邱旭力冷冻食品批发经营部",
         "count": 1
       },
       {
@@ -21043,6 +21391,10 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
+        "name": "线下-顺意丰食品销售(河北)有限公司(河北)",
+        "count": 1
+      },
+      {
         "name": "线下-高安市武全商贸有限公司",
         "count": 1
       },
@@ -21051,23 +21403,23 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "count": 1
       },
       {
+        "name": "线下-高碑店市高碑店新大都冷饮门市部",
+        "count": 1
+      },
+      {
         "name": "线下-魏县明奎冷库商贸有限公司",
         "count": 1
       },
       {
-        "name": "线下-魏县朱姐速冻食品配送中心",
-        "count": 1
-      },
-      {
-        "name": "线下-鸡泽县铄钎商贸有限公司",
-        "count": 1
-      },
-      {
-        "name": "线下-鹿邑县华旭鸿商贸有限公司",
+        "name": "线下-鹤壁市九鲜商贸有限公司",
         "count": 1
       },
       {
         "name": "线下-龙口市立德商行",
+        "count": 1
+      },
+      {
+        "name": "线下-龚向辉",
         "count": 1
       }
     ],
@@ -22695,2280 +23047,575 @@ window.MARKET_ORDER_GOVERNANCE_BY_MONTH = {
         "result": "未查实",
         "penaltyNotice": "",
         "penaltyImages": []
+      },
+      {
+        "seq": "20261120110",
+        "auditDate": "2026-11-20",
+        "province": "安徽",
+        "city": "阜阳",
+        "feedback": "问渔",
+        "batch": "2026-09-17",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈城市经理，区域内部沟通解决",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261120111",
+        "auditDate": "2026-11-20",
+        "province": "河北",
+        "city": "保定曲阳县",
+        "feedback": "毛豆",
+        "batch": "2026-08-14",
+        "verified": "已查实",
+        "remark": "省区内部沟通处理（结果同步稽核）",
+        "smuggler": "线下-河北三尺鲜商贸有限公司",
+        "result": "内部处理",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261121112",
+        "auditDate": "2026-11-21",
+        "province": "山东",
+        "city": "肥城",
+        "feedback": "恒昌",
+        "batch": "2026-08-23",
+        "verified": "已查实",
+        "remark": "省区内部沟通处理（结果同步稽核）",
+        "smuggler": "线下-泰安市新泰丰商贸有限公司",
+        "result": "内部处理",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261121113",
+        "auditDate": "2026-11-21",
+        "province": "湖北",
+        "city": "恩施",
+        "feedback": "穿石",
+        "batch": "2026-09-08",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈省总，区域沟通",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261121114",
+        "auditDate": "2026-11-21",
+        "province": "河北",
+        "city": "保定",
+        "feedback": "毛豆",
+        "batch": "2026-08-30",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈城市经理，继续收集产品",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261123115",
+        "auditDate": "2026-11-23",
+        "province": "广西",
+        "city": "玉林",
+        "feedback": "其光",
+        "batch": "2026-09-21",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈城市经理，省区内部沟通解决",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261123116",
+        "auditDate": "2026-11-23",
+        "province": "广东",
+        "city": "云浮",
+        "feedback": "梧桐",
+        "batch": "2026-05-16",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈省总，省区内部沟通解决",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261123117",
+        "auditDate": "2026-11-23",
+        "province": "河南",
+        "city": "开封尉氏",
+        "feedback": "空明",
+        "batch": "2026-03-25",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈销管，区域内部沟通解决",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261123118",
+        "auditDate": "2026-11-23",
+        "province": "河北",
+        "city": "邢台",
+        "feedback": "晴天",
+        "batch": "2026-09-29",
+        "verified": "已查实",
+        "remark": "省区内部沟通处理（结果同步稽核）",
+        "smuggler": "线下-石家庄市鑫品源贸易有限公司",
+        "result": "内部处理",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261124119",
+        "auditDate": "2026-11-24",
+        "province": "山西",
+        "city": "洪洞",
+        "feedback": "秉峰",
+        "batch": "2026-09-08",
+        "verified": "已查实",
+        "remark": "省区内部沟通处理（结果同步稽核）",
+        "smuggler": "线下-山西荷美斯食品科技有限公司",
+        "result": "内部处理",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261124120",
+        "auditDate": "2026-11-24",
+        "province": "河北",
+        "city": "廊坊",
+        "feedback": "晚星",
+        "batch": "2026-10-15",
+        "verified": "已查实",
+        "remark": "二批供货正在了解情况",
+        "smuggler": "线下-北京京贵恒兴商贸有限公司",
+        "result": "内部处理",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261124121",
+        "auditDate": "2026-11-24",
+        "province": "安徽",
+        "city": "宿州",
+        "feedback": "启航",
+        "batch": "2026-09-23",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈城市经理，继续收集产品",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261124122",
+        "auditDate": "2026-11-24",
+        "province": "安徽",
+        "city": "界首",
+        "feedback": "寒客",
+        "batch": "2026-08-31",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈城市经理，继续收集产品",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261124123",
+        "auditDate": "2026-11-24",
+        "province": "河北",
+        "city": "秦皇岛",
+        "feedback": "宸朔",
+        "batch": "2026-09-03",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈城市经理，省区内部沟通解决",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261124124",
+        "auditDate": "2026-11-24",
+        "province": "河南",
+        "city": "安阳滑县",
+        "feedback": "空明",
+        "batch": "2026-08-26",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈销管，继续收集产品",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261124125",
+        "auditDate": "2026-11-24",
+        "province": "河南",
+        "city": "周口",
+        "feedback": "空明",
+        "batch": "2026-05-26",
+        "verified": "已查实",
+        "remark": "省区内部沟通处理（结果同步稽核）",
+        "smuggler": "线下-河南良麟食品有限公司",
+        "result": "内部处理",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261125126",
+        "auditDate": "2026-11-25",
+        "province": "安徽",
+        "city": "宿州",
+        "feedback": "启航",
+        "batch": "2026-09-05",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈城市经理，继续收集产品",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261125127",
+        "auditDate": "2026-11-25",
+        "province": "湖北",
+        "city": "恩施",
+        "feedback": "穿石",
+        "batch": "2026-09-25",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈省总，继续收集产品",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261125128",
+        "auditDate": "2026-11-25",
+        "province": "河北",
+        "city": "廊坊",
+        "feedback": "晚星",
+        "batch": "2026-09-09",
+        "verified": "已查实",
+        "remark": "省区内部沟通处理（结果同步稽核）",
+        "smuggler": "线下-霸州市百嘉德商贸有限公司",
+        "result": "内部处理",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261125129",
+        "auditDate": "2026-11-25",
+        "province": "天津",
+        "city": "天津",
+        "feedback": "松檐",
+        "batch": "2026-10-13",
+        "verified": "已查实",
+        "remark": "省区内部沟通处理（结果同步稽核）",
+        "smuggler": "线下-天津开发区尚源商贸有限公司",
+        "result": "内部处理",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261126130",
+        "auditDate": "2026-11-26",
+        "province": "重庆",
+        "city": "重庆",
+        "feedback": "玫瑰",
+        "batch": "2026-09-08",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈销管，区域内部沟通解决",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261126131",
+        "auditDate": "2026-11-26",
+        "province": "安徽",
+        "city": "宿州",
+        "feedback": "启航",
+        "batch": "2026-06-22",
+        "verified": "已查实",
+        "remark": "正在安排收货按制度处理",
+        "smuggler": "线下-睢宁冰凌商贸有限公司",
+        "result": "内部处理",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261126132",
+        "auditDate": "2026-11-26",
+        "province": "安徽",
+        "city": "淮北濉溪县",
+        "feedback": "启航",
+        "batch": "2026-08-21",
+        "verified": "已查实",
+        "remark": "正在安排收货按制度处理",
+        "smuggler": "线下-徐州市悦新供应链管理有限公司",
+        "result": "内部处理",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261126133",
+        "auditDate": "2026-11-26",
+        "province": "广西",
+        "city": "贺州",
+        "feedback": "庄周",
+        "batch": "2026-06-06",
+        "verified": "已查实",
+        "remark": "正在了解情况",
+        "smuggler": "线下-英德市广盛冷冻食品贸易有限责任公司",
+        "result": "内部处理",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261126134",
+        "auditDate": "2026-11-26",
+        "province": "安徽",
+        "city": "萧县",
+        "feedback": "启航",
+        "batch": "2026-08-18",
+        "verified": "未查实",
+        "remark": "",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261127134",
+        "auditDate": "2026-11-27",
+        "province": "江西",
+        "city": "萍乡芦溪",
+        "feedback": "路修",
+        "batch": "2026-09-18",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈销管，区域沟通解决",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261127135",
+        "auditDate": "2026-11-27",
+        "province": "山东",
+        "city": "安丘",
+        "feedback": "风筝",
+        "batch": "2026-10-28",
+        "verified": "已查实",
+        "remark": "省区内部沟通处理（结果同步稽核）",
+        "smuggler": "线下-济南联美食品有限公司",
+        "result": "内部处理",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261127136",
+        "auditDate": "2026-11-27",
+        "province": "河南",
+        "city": "许昌",
+        "feedback": "南山",
+        "batch": "2026-07-05",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈销管，区域内部沟通解决",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261127137",
+        "auditDate": "2026-11-27",
+        "province": "山东",
+        "city": "滨州",
+        "feedback": "风筝",
+        "batch": "2026-09-04",
+        "verified": "已查实",
+        "remark": "省区内部沟通处理（结果同步稽核）",
+        "smuggler": "线下-济南禧悦食品有限公司",
+        "result": "内部处理",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261127138",
+        "auditDate": "2026-11-27",
+        "province": "山东",
+        "city": "青岛",
+        "feedback": "赤道",
+        "batch": "2026-04-17",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈城市经理，区域内部沟通解决",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261127139",
+        "auditDate": "2026-11-27",
+        "province": "河南",
+        "city": "周口沈丘",
+        "feedback": "空明",
+        "batch": "2026-08-07",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈销管，区域内部沟通解决",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261130140",
+        "auditDate": "2026-11-30",
+        "province": "江西",
+        "city": "",
+        "feedback": "云奕",
+        "batch": "2026-03-10",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈销管，区域内部沟通解决",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261130141",
+        "auditDate": "2026-11-30",
+        "province": "陕西",
+        "city": "澄城县",
+        "feedback": "天山",
+        "batch": "2026-09-06",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈城市经理，区域内部沟通解决",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "20261130142",
+        "auditDate": "2026-11-30",
+        "province": "山东",
+        "city": "德州夏津",
+        "feedback": "恒昌",
+        "batch": "2026-10-05",
+        "verified": "已查实",
+        "remark": "省区内部沟通处理（结果同步稽核）",
+        "smuggler": "线下-聊城市可达商贸有限公司",
+        "result": "内部处理",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      }
+    ]
+  },
+  "12月": {
+    "month": "12月",
+    "source": "市场稽核部重点工作.xlsx / 市场秩序治理",
+    "caseCount": 2,
+    "customerCount": 0,
+    "lockedCustomerCount": 1,
+    "punishCount": 0,
+    "internalCount": 1,
+    "unverifiedCount": 1,
+    "otherNotes": [],
+    "provinceRank": [
+      {
+        "name": "河南",
+        "count": 2
+      }
+    ],
+    "customerRank": [],
+    "caseDetails": [
+      {
+        "seq": "2026120101",
+        "auditDate": "2026-12-01",
+        "province": "河南",
+        "city": "商丘夏邑",
+        "feedback": "空明",
+        "batch": "2026-07-26",
+        "verified": "已查实",
+        "remark": "省区内部沟通处理（结果同步稽核）",
+        "smuggler": "线下-永城市瑞和商贸有限公司",
+        "result": "内部处理",
+        "penaltyNotice": "",
+        "penaltyImages": []
+      },
+      {
+        "seq": "2026120102",
+        "auditDate": "2026-12-01",
+        "province": "河南",
+        "city": "孟津",
+        "feedback": "空明",
+        "batch": "2026-05-16",
+        "verified": "未查实",
+        "remark": "嫌疑客户已反馈销管，省区内部沟通解决",
+        "smuggler": "",
+        "result": "未查实",
+        "penaltyNotice": "",
+        "penaltyImages": []
       }
     ]
   }
 };
-window.MARKET_ORDER_GOVERNANCE = window.MARKET_ORDER_GOVERNANCE_BY_MONTH[window.MAIN_SELECTED_MONTH || "11月"] || {
-  "month": "11月",
+window.MARKET_ORDER_GOVERNANCE = window.MARKET_ORDER_GOVERNANCE_BY_MONTH[window.MAIN_SELECTED_MONTH || "12月"] || {
+  "month": "12月",
   "source": "市场稽核部重点工作.xlsx / 市场秩序治理",
-  "caseCount": 116,
-  "customerCount": 139,
-  "lockedCustomerCount": 16,
+  "caseCount": 2,
+  "customerCount": 0,
+  "lockedCustomerCount": 1,
   "punishCount": 0,
-  "internalCount": 16,
-  "unverifiedCount": 100,
+  "internalCount": 1,
+  "unverifiedCount": 1,
   "otherNotes": [],
   "provinceRank": [
     {
       "name": "河南",
-      "count": 30
-    },
-    {
-      "name": "安徽",
-      "count": 21
-    },
-    {
-      "name": "河北",
-      "count": 19
-    },
-    {
-      "name": "湖北",
-      "count": 11
-    },
-    {
-      "name": "山东",
-      "count": 8
-    },
-    {
-      "name": "云南",
-      "count": 5
-    },
-    {
-      "name": "天津",
-      "count": 3
-    },
-    {
-      "name": "辽宁",
-      "count": 3
-    },
-    {
-      "name": "北京",
       "count": 2
-    },
-    {
-      "name": "宁夏",
-      "count": 2
-    },
-    {
-      "name": "山西",
-      "count": 2
-    },
-    {
-      "name": "甘肃",
-      "count": 2
-    },
-    {
-      "name": "广东",
-      "count": 1
-    },
-    {
-      "name": "广西",
-      "count": 1
-    },
-    {
-      "name": "新疆",
-      "count": 1
-    },
-    {
-      "name": "江苏",
-      "count": 1
-    },
-    {
-      "name": "湖南",
-      "count": 1
-    },
-    {
-      "name": "重庆",
-      "count": 1
-    },
-    {
-      "name": "陕西",
-      "count": 1
-    },
-    {
-      "name": "黑龙江",
-      "count": 1
     }
   ],
-  "customerRank": [
-    {
-      "name": "线下-唐山天地乐食品有限公司",
-      "count": 5
-    },
-    {
-      "name": "线下-尉氏县森林果果商贸有限公司",
-      "count": 4
-    },
-    {
-      "name": "线下-聊城文聪食品有限公司",
-      "count": 4
-    },
-    {
-      "name": "线下-河南妙口福食品有限公司",
-      "count": 3
-    },
-    {
-      "name": "线下-河南省灵珠哪吒供应链管理有限公司",
-      "count": 3
-    },
-    {
-      "name": "线下-河南良麟食品有限公司",
-      "count": 3
-    },
-    {
-      "name": "线下-长沙红欢喜供应链管理有限公司",
-      "count": 3
-    },
-    {
-      "name": "线下-乌鲁木齐厨士邦商贸有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-保定晶那商贸有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-保定金大商贸有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-天津鸿熙优选科技有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-太和县泳翔商贸",
-      "count": 2
-    },
-    {
-      "name": "线下-宿州汉中商贸有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-山西荷美斯食品科技有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-平舆县西工业区永乐冷食",
-      "count": 2
-    },
-    {
-      "name": "线下-徐州市悦新供应链管理有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-德州市聚旺德水产有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-扈阳(天津)食品销售有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-新疆开利尔商贸有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-昌乐县冰鲜食品经营部",
-      "count": 2
-    },
-    {
-      "name": "线下-武汉思莱怡食品有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-沧州新阿奇商贸有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-河南华世食品有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-河南晴年商贸有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-淮北聚江商贸有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-湖南宁友水产品有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-石家庄伯利恒商贸有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-石家庄绮俪商贸有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-石家庄驰兴食品有限责任公司",
-      "count": 2
-    },
-    {
-      "name": "线下-美顺食品经营部",
-      "count": 2
-    },
-    {
-      "name": "线下-聊城市可达商贸有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-菏泽隆驰商贸有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-阜阳市新利大商贸有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-颍上县合润商贸有限公司",
-      "count": 2
-    },
-    {
-      "name": "线下-三门峡市帝康食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-上海熙华食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-临沂商城康鑫冷冻食品销售经营部",
-      "count": 1
-    },
-    {
-      "name": "线下-临漳县老煤点冻品行食品店",
-      "count": 1
-    },
-    {
-      "name": "线下-乌鲁木齐福星海贸易发展有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-乌鲁木齐金百城商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-亳州市泰丰食品销售有限责任公司",
-      "count": 1
-    },
-    {
-      "name": "线下-亳州市鑫润食品销售有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-伊犁创泽商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-保定市徐水区东浩调料店",
-      "count": 1
-    },
-    {
-      "name": "线下-保定市锦禾晟供应链管理有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-元江县佳兴商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-兰州乾圣商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-兰州晴江冷链食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-兰考双见副食店",
-      "count": 1
-    },
-    {
-      "name": "线下-内乡县锦汇速冻食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-内蒙古蒙珍泉贸易有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-内蒙古鸿恩商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-北京合众创势商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-北京泰和力创商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-北京海林天商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-北京雪霖声泽商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-南昌芳捷餐饮管理有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-博乐市德丰万家",
-      "count": 1
-    },
-    {
-      "name": "线下-吉林省龙鹏经贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-吴桥亿源冷冻食品店",
-      "count": 1
-    },
-    {
-      "name": "线下-商丘沅博商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-商丘骐铄商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-嘉峪关开心乐冷冻食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-天门市望远商行",
-      "count": 1
-    },
-    {
-      "name": "线下-娄底牧樱食品有限责任公司",
-      "count": 1
-    },
-    {
-      "name": "线下-宁夏好谊汇商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-安陆市富益商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-宿迁线下客户样品",
-      "count": 1
-    },
-    {
-      "name": "线下-山西东呈祥商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-山西鸿财润冷冻食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-广西利贝尔商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-开封市祥符区兴隆森成食品店",
-      "count": 1
-    },
-    {
-      "name": "线下-徐州宏顶食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-德州津铭食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-德州银星商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-恩施州东杜商贸有限责任公司",
-      "count": 1
-    },
-    {
-      "name": "线下-房县鸿顺水产有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-承德市坤丰商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-招远市乐嘉食品经销部",
-      "count": 1
-    },
-    {
-      "name": "线下-文安县漫雪商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-新疆同盛源优选电子商务有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-新郑市朋哥小吃服务店",
-      "count": 1
-    },
-    {
-      "name": "线下-昆明哩哇食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-曲靖合达商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-曹县喜地鸿运冷冻食品销售有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-武威昱晔商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-武汉汇鑫莱食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-毛毛雨食品销售(河北)有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-江西奥丝思贸易有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-沧州乾元国际贸易有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-河南建业供应链有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-济南禧悦食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-济南联美食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-济宁市兖州区畅硕商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-淄博金润林食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-淅川 杨俊",
-      "count": 1
-    },
-    {
-      "name": "线下-淮南市红洋商贸有限责任公司",
-      "count": 1
-    },
-    {
-      "name": "线下-湖北嘉福盛冷链食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-湖北顺祺商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-滕州佰狮食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-潍坊惠海商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-潍坊王氏兄弟商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-潍坊程祥商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-甘肃仓满源冷链仓储有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-甘肃海润冷链食品有限责任公司",
-      "count": 1
-    },
-    {
-      "name": "线下-甘肃火聚优品商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-真市美供应链（沈阳）有限公司（辽宁）",
-      "count": 1
-    },
-    {
-      "name": "线下-秦皇岛福亿食品有限责任公司",
-      "count": 1
-    },
-    {
-      "name": "线下-粤美味",
-      "count": 1
-    },
-    {
-      "name": "线下-荆州市泰源商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-莱阳市小能量零食批发部",
-      "count": 1
-    },
-    {
-      "name": "线下-菏泽欣飞腾食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-蕲春县兴荣商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-蚌埠市鑫仑商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-衡水开隆食品商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-西平县冰鑫商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-许昌豫茂源食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-赣州冰源贸易有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-通辽市钱裕商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-邯郸市冰星商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-邯郸市昊坛贸易有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-郑州乾泰食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-郓城三九冷饮",
-      "count": 1
-    },
-    {
-      "name": "线下-郓城县士杰商贸中心",
-      "count": 1
-    },
-    {
-      "name": "线下-重庆骆乐雪商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-长沙鼎坤食品贸易有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-阳新县三兴商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-陕西好食汇冷链食品有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-陕西领鲜优怡供应链有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-霸州市汇川商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-霸州泽海食品商贸冷库",
-      "count": 1
-    },
-    {
-      "name": "线下-青海美西明商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-高安市武全商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-高密市鑫达冷饮批发店",
-      "count": 1
-    },
-    {
-      "name": "线下-魏县明奎冷库商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-魏县朱姐速冻食品配送中心",
-      "count": 1
-    },
-    {
-      "name": "线下-鸡泽县铄钎商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-鹿邑县华旭鸿商贸有限公司",
-      "count": 1
-    },
-    {
-      "name": "线下-龙口市立德商行",
-      "count": 1
-    }
-  ],
+  "customerRank": [],
   "caseDetails": [
     {
-      "seq": "2026110101",
-      "auditDate": "2026-11-01",
-      "province": "山东",
-      "city": "",
-      "feedback": "恒昌",
-      "batch": "2026-08-10",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈省总，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110102",
-      "auditDate": "2026-11-01",
-      "province": "云南",
-      "city": "",
-      "feedback": "牧也",
-      "batch": "2026-09-06",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110103",
-      "auditDate": "2026-11-01",
-      "province": "湖北",
-      "city": "孝感云梦县",
-      "feedback": "云舟",
-      "batch": "2026-04-30",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110104",
-      "auditDate": "2026-11-01",
-      "province": "北京",
-      "city": "北京",
-      "feedback": "乐途",
-      "batch": "2026-03-11",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110105",
-      "auditDate": "2026-11-01",
-      "province": "安徽",
-      "city": "宿州",
-      "feedback": "启航",
-      "batch": "2026-07-29",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110106",
-      "auditDate": "2026-11-01",
-      "province": "湖北",
-      "city": "阳新县",
-      "feedback": "柏舟",
-      "batch": "2026-08-26",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110107",
-      "auditDate": "2026-11-01",
-      "province": "甘肃",
-      "city": "",
-      "feedback": "涵川",
-      "batch": "2026-02-07",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110108",
-      "auditDate": "2026-11-01",
-      "province": "河南",
-      "city": "灵宝",
-      "feedback": "空明",
-      "batch": "2026-04-18",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110109",
-      "auditDate": "2026-11-01",
-      "province": "河南",
-      "city": "周口淮阳",
-      "feedback": "空明",
-      "batch": "2026-05-18",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110110",
-      "auditDate": "2026-11-01",
-      "province": "河北",
-      "city": "三河市",
-      "feedback": "晚星",
-      "batch": "2026-08-12",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110111",
-      "auditDate": "2026-11-01",
-      "province": "河北",
-      "city": "三河市",
-      "feedback": "晚星",
-      "batch": "2026-05-21",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110112",
-      "auditDate": "2026-11-01",
-      "province": "河北",
-      "city": "廊坊",
-      "feedback": "晚星",
-      "batch": "2026-07-28",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110113",
-      "auditDate": "2026-11-01",
-      "province": "河北",
-      "city": "廊坊",
-      "feedback": "晚星",
-      "batch": "2026-03-04",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110214",
-      "auditDate": "2026-11-02",
-      "province": "安徽",
-      "city": "宿州",
-      "feedback": "启航",
-      "batch": "2026-08-22",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110215",
-      "auditDate": "2026-11-02",
-      "province": "山东",
-      "city": "德州夏津",
-      "feedback": "恒昌",
-      "batch": "2026-07-16",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈省总，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110216",
-      "auditDate": "2026-11-02",
-      "province": "河南",
-      "city": "焦作",
-      "feedback": "艾烽",
-      "batch": "2026-09-19",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110217",
-      "auditDate": "2026-11-02",
-      "province": "河南",
-      "city": "驻马店西平",
-      "feedback": "程铭",
-      "batch": "2026-08-30",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110218",
-      "auditDate": "2026-11-02",
-      "province": "山东",
-      "city": "德州乐陵",
-      "feedback": "恒昌",
-      "batch": "2026-08-28",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈省总，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110219",
-      "auditDate": "2026-11-02",
-      "province": "天津",
-      "city": "天津",
-      "feedback": "一阳",
-      "batch": "2026-09-05",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110220",
-      "auditDate": "2026-11-02",
-      "province": "山东",
-      "city": "邹平",
-      "feedback": "风筝",
-      "batch": "2026-04-23",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110221",
-      "auditDate": "2026-11-02",
-      "province": "山东",
-      "city": "青岛",
-      "feedback": "赤道",
-      "batch": "2026-03-24",
-      "verified": "已查实",
-      "remark": "省区内部沟通处理（结果同步稽核）",
-      "smuggler": "线下-高密市鑫达冷饮批发店\n线下-潍坊王氏兄弟商贸有限公司",
-      "result": "内部处理",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110222",
-      "auditDate": "2026-11-02",
-      "province": "安徽",
-      "city": "蒙城",
-      "feedback": "渐学",
-      "batch": "2026-09-20",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110223",
-      "auditDate": "2026-11-02",
-      "province": "河南",
-      "city": "新安县",
-      "feedback": "洛水",
-      "batch": "2026-03-08",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110324",
-      "auditDate": "2026-11-03",
-      "province": "河南",
-      "city": "三门峡",
-      "feedback": "空明",
-      "batch": "2026-07-11",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110325",
-      "auditDate": "2026-11-03",
-      "province": "辽宁",
-      "city": "北票市",
-      "feedback": "",
-      "batch": "2026-06-29",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110326",
-      "auditDate": "2026-11-03",
-      "province": "广西",
-      "city": "玉林",
-      "feedback": "其光",
-      "batch": "2026-04-17",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110327",
-      "auditDate": "2026-11-03",
-      "province": "河南",
-      "city": "开封兰考",
-      "feedback": "空明",
-      "batch": "2026-08-23",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110328",
-      "auditDate": "2026-11-03",
-      "province": "河北",
-      "city": "承德",
-      "feedback": "凌岳",
-      "batch": "2026-07-09",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110329",
-      "auditDate": "2026-11-03",
-      "province": "河北",
-      "city": "保定",
-      "feedback": "砚溪",
-      "batch": "2026-04-04",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110430",
-      "auditDate": "2026-11-04",
-      "province": "新疆",
-      "city": "乌鲁木齐",
-      "feedback": "涵川",
-      "batch": "2026-09-14",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110431",
-      "auditDate": "2026-11-04",
-      "province": "湖北",
-      "city": "利川",
-      "feedback": "风行",
-      "batch": "2026-07-19",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110432",
-      "auditDate": "2026-11-04",
-      "province": "安徽",
-      "city": "淮南",
-      "feedback": "速恒",
-      "batch": "2026-10-03",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110433",
-      "auditDate": "2026-11-04",
-      "province": "天津",
-      "city": "天津",
-      "feedback": "松檐",
-      "batch": "2026-06-16",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110534",
-      "auditDate": "2026-11-05",
-      "province": "安徽",
-      "city": "淮南",
-      "feedback": "速恒",
-      "batch": "2026-05-20",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110535",
-      "auditDate": "2026-11-05",
-      "province": "湖北",
-      "city": "咸宁",
-      "feedback": "恒远",
-      "batch": "2026-07-27",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110536",
-      "auditDate": "2026-11-05",
-      "province": "河北",
-      "city": "保定",
-      "feedback": "砚溪",
-      "batch": "2026-05-06",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110537",
-      "auditDate": "2026-11-05",
-      "province": "河北",
-      "city": "唐山",
-      "feedback": "知上",
-      "batch": "2026-09-10",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，对嫌疑客户打码加强管控",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110538",
-      "auditDate": "2026-11-05",
-      "province": "湖北",
-      "city": "",
-      "feedback": "柏舟",
-      "batch": "2026-10-07",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，对嫌疑客户打码加强管控",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110539",
-      "auditDate": "2026-11-05",
-      "province": "河南",
-      "city": "焦作武陟",
-      "feedback": "艾烽",
-      "batch": "2026-08-03",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110540",
-      "auditDate": "2026-11-06",
-      "province": "河南",
-      "city": "林州",
-      "feedback": "空明",
-      "batch": "2026-05-13",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110541",
-      "auditDate": "2026-11-06",
-      "province": "河南",
-      "city": "南阳",
-      "feedback": "空明",
-      "batch": "2026-08-29",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110542",
-      "auditDate": "2026-11-06",
-      "province": "云南",
-      "city": "",
-      "feedback": "牧也",
-      "batch": "2026-04-21",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110543",
-      "auditDate": "2026-11-06",
-      "province": "河北",
-      "city": "大名",
-      "feedback": "南柚",
-      "batch": "2026-08-31",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110544",
-      "auditDate": "2026-11-06",
-      "province": "安徽",
-      "city": "界首",
-      "feedback": "寒客",
-      "batch": "2026-07-16",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110545",
-      "auditDate": "2026-11-06",
-      "province": "安徽",
-      "city": "淮北濉溪县",
-      "feedback": "启航",
-      "batch": "2026-06-20",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110546",
-      "auditDate": "2026-11-06",
-      "province": "安徽",
-      "city": "淮北濉溪县",
-      "feedback": "启航",
-      "batch": "2026-07-07",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110640",
-      "auditDate": "2026-11-06",
-      "province": "河南",
-      "city": "林州",
-      "feedback": "空明",
-      "batch": "2026-05-13",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110641",
-      "auditDate": "2026-11-06",
-      "province": "河南",
-      "city": "南阳",
-      "feedback": "空明",
-      "batch": "2026-08-29",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110642",
-      "auditDate": "2026-11-06",
-      "province": "云南",
-      "city": "",
-      "feedback": "牧也",
-      "batch": "2026-04-21",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110643",
-      "auditDate": "2026-11-06",
-      "province": "河北",
-      "city": "大名",
-      "feedback": "南柚",
-      "batch": "2026-08-31",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110644",
-      "auditDate": "2026-11-06",
-      "province": "安徽",
-      "city": "界首",
-      "feedback": "寒客",
-      "batch": "2026-07-16",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110645",
-      "auditDate": "2026-11-06",
-      "province": "安徽",
-      "city": "淮北濉溪县",
-      "feedback": "启航",
-      "batch": "2026-06-20",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110646",
-      "auditDate": "2026-11-06",
-      "province": "安徽",
-      "city": "淮北濉溪县",
-      "feedback": "启航",
-      "batch": "2026-07-07",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110647",
-      "auditDate": "2026-11-06",
-      "province": "河北",
-      "city": "邯郸曲周",
-      "feedback": "南柚",
-      "batch": "2026-08-30",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110648",
-      "auditDate": "2026-11-06",
-      "province": "甘肃",
-      "city": "",
-      "feedback": "查理",
-      "batch": "2026-10-03",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110749",
-      "auditDate": "2026-11-07",
-      "province": "安徽",
-      "city": "怀远",
-      "feedback": "北岸",
-      "batch": "2026-08-02",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110750",
-      "auditDate": "2026-11-07",
-      "province": "湖北",
-      "city": "恩施",
-      "feedback": "穿石",
-      "batch": "2026-09-19",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈省总，区域沟通",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110951",
-      "auditDate": "2026-11-09",
-      "province": "河北",
-      "city": "承德",
-      "feedback": "凌岳",
-      "batch": "2026-08-30",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110952",
-      "auditDate": "2026-11-09",
-      "province": "天津",
-      "city": "天津",
-      "feedback": "一阳",
-      "batch": "2026-09-17",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110953",
-      "auditDate": "2026-11-09",
-      "province": "山东",
-      "city": "梁山",
-      "feedback": "恒昌",
-      "batch": "2026-08-16",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈省总，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110954",
-      "auditDate": "2026-11-09",
-      "province": "江苏",
-      "city": "淮安",
-      "feedback": "昌俊",
-      "batch": "2026-09-11",
-      "verified": "已查实",
-      "remark": "省区内部沟通处理（结果同步稽核）",
-      "smuggler": "线下-连云港飞荣农副产品配送有限公司",
-      "result": "内部处理",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110955",
-      "auditDate": "2026-11-09",
-      "province": "黑龙江",
-      "city": "佳木斯桦川",
-      "feedback": "中原",
-      "batch": "2026-09-12",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈省总，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110956",
-      "auditDate": "2026-11-09",
-      "province": "辽宁",
-      "city": "铁岭昌图",
-      "feedback": "文博",
-      "batch": "2026-09-21",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026110957",
-      "auditDate": "2026-11-09",
-      "province": "河南",
-      "city": "南阳",
-      "feedback": "知白",
-      "batch": "2026-01-04",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111058",
-      "auditDate": "2026-11-10",
-      "province": "山东",
-      "city": "菏泽",
-      "feedback": "向阳",
-      "batch": "2026-09-19",
-      "verified": "已查实",
-      "remark": "省区内部沟通处理（结果同步稽核）",
-      "smuggler": "线下-潍坊惠海商贸有限公司\n线下-菏泽鲁西新区韩虎勤食品经营部",
-      "result": "内部处理",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111059",
-      "auditDate": "2026-11-10",
-      "province": "河北",
-      "city": "保定",
-      "feedback": "砚溪",
-      "batch": "2026-07-27",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111060",
-      "auditDate": "2026-11-10",
-      "province": "河北",
-      "city": "衡水",
-      "feedback": "日升",
-      "batch": "2026-09-13",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111061",
-      "auditDate": "2026-11-10",
-      "province": "重庆",
-      "city": "重庆",
-      "feedback": "玫瑰",
-      "batch": "2026-10-13",
-      "verified": "已查实",
-      "remark": "省区内部沟通处理（结果同步稽核）",
-      "smuggler": "线下-重庆春初商贸有限公司",
-      "result": "内部处理",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111062",
-      "auditDate": "2026-11-10",
-      "province": "安徽",
-      "city": "蚌埠怀远",
-      "feedback": "北岸",
-      "batch": "2026-07-19",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111063",
-      "auditDate": "2026-11-10",
-      "province": "河北",
-      "city": "无极县",
-      "feedback": "方隅",
-      "batch": "2026-05-26",
-      "verified": "已查实",
-      "remark": "省区内部沟通处理（结果同步稽核）",
-      "smuggler": "线下-顺意丰食品销售(河北)有限公司(河北)",
-      "result": "内部处理",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111064",
-      "auditDate": "2026-11-10",
-      "province": "云南",
-      "city": "富民县",
-      "feedback": "牧也",
-      "batch": "2026-06-18",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111065",
-      "auditDate": "2026-11-10",
-      "province": "广东",
-      "city": "惠州",
-      "feedback": "长城",
-      "batch": "2026-09-09",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111066",
-      "auditDate": "2026-11-10",
-      "province": "河南",
-      "city": "商丘虞城",
-      "feedback": "空明",
-      "batch": "2026-07-28",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111067",
-      "auditDate": "2026-11-10",
-      "province": "河南",
-      "city": "南阳南召",
-      "feedback": "空明",
-      "batch": "2026-09-10",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111068",
-      "auditDate": "2026-11-10",
-      "province": "辽宁",
-      "city": "铁岭",
-      "feedback": "文博",
-      "batch": "2026-10-13",
-      "verified": "已查实",
-      "remark": "省区内部沟通处理（结果同步稽核）",
-      "smuggler": "线下-沈阳浚恒贸易有限公司",
-      "result": "内部处理",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111169",
-      "auditDate": "2026-11-11",
-      "province": "宁夏",
-      "city": "中卫",
-      "feedback": "空明",
-      "batch": "2026-05-21",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111170",
-      "auditDate": "2026-11-11",
-      "province": "宁夏",
-      "city": "中宁县",
-      "feedback": "空明",
-      "batch": "2026-08-09",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111171",
-      "auditDate": "2026-11-11",
-      "province": "河南",
-      "city": "新乡长垣",
-      "feedback": "空明",
-      "batch": "2026-06-03",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111172",
-      "auditDate": "2026-11-11",
-      "province": "河南",
-      "city": "卫辉",
-      "feedback": "空明",
-      "batch": "2026-09-11",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111173",
-      "auditDate": "2026-11-11",
-      "province": "湖北",
-      "city": "十堰",
-      "feedback": "骁川",
-      "batch": "2026-04-17",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111174",
-      "auditDate": "2026-11-11",
-      "province": "云南",
-      "city": "弥勒",
-      "feedback": "牧也",
-      "batch": "2026-09-06",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111275",
-      "auditDate": "2026-11-12",
-      "province": "安徽",
-      "city": "",
-      "feedback": "寒客",
-      "batch": "2026-03-15",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈区域经理，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111276",
-      "auditDate": "2026-11-12",
-      "province": "河南",
-      "city": "新乡长垣",
-      "feedback": "空明",
-      "batch": "2026-06-28",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111277",
-      "auditDate": "2026-11-12",
+      "seq": "2026120101",
+      "auditDate": "2026-12-01",
       "province": "河南",
       "city": "商丘夏邑",
       "feedback": "空明",
-      "batch": "2026-05-15",
+      "batch": "2026-07-26",
       "verified": "已查实",
       "remark": "省区内部沟通处理（结果同步稽核）",
-      "smuggler": "线下-虞城县传恩速冻食品经营店",
+      "smuggler": "线下-永城市瑞和商贸有限公司",
       "result": "内部处理",
       "penaltyNotice": "",
       "penaltyImages": []
     },
     {
-      "seq": "2026111278",
-      "auditDate": "2026-11-12",
-      "province": "湖北",
-      "city": "荆门",
-      "feedback": "骁途",
-      "batch": "2026-08-05",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111279",
-      "auditDate": "2026-11-12",
-      "province": "河北",
-      "city": "邯郸曲周",
-      "feedback": "南柚",
-      "batch": "2026-09-17",
-      "verified": "已查实",
-      "remark": "省区内部沟通处理（结果同步稽核）",
-      "smuggler": "线下-邯郸市复兴区嘉尚贸易有限公司",
-      "result": "内部处理",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111280",
-      "auditDate": "2026-11-12",
-      "province": "陕西",
-      "city": "榆林",
-      "feedback": "长江",
-      "batch": "2026-10-19",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111281",
-      "auditDate": "2026-11-12",
+      "seq": "2026120102",
+      "auditDate": "2026-12-01",
       "province": "河南",
-      "city": "商丘夏邑",
-      "feedback": "瑾年",
-      "batch": "2026-09-18",
-      "verified": "已查实",
-      "remark": "正在了解情况",
-      "smuggler": "线下-菏泽市永生食品有限公司",
-      "result": "内部处理",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111282",
-      "auditDate": "2026-11-12",
-      "province": "安徽",
-      "city": "蚌埠怀远",
-      "feedback": "北岸",
-      "batch": "2026-10-09",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111383",
-      "auditDate": "2026-11-13",
-      "province": "河南",
-      "city": "卫辉",
+      "city": "孟津",
       "feedback": "空明",
-      "batch": "2026-04-11",
+      "batch": "2026-05-16",
       "verified": "未查实",
       "remark": "嫌疑客户已反馈销管，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111384",
-      "auditDate": "2026-11-13",
-      "province": "山西",
-      "city": "晋城",
-      "feedback": "子墨",
-      "batch": "2026-05-12",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，区域沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111385",
-      "auditDate": "2026-11-13",
-      "province": "安徽",
-      "city": "宿州",
-      "feedback": "启航",
-      "batch": "2026-09-13",
-      "verified": "已查实",
-      "remark": "正在了解情况",
-      "smuggler": "线下-江苏瑞德翔食品有限公司",
-      "result": "内部处理",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111386",
-      "auditDate": "2026-11-13",
-      "province": "河北",
-      "city": "保定",
-      "feedback": "砚溪",
-      "batch": "2026-08-04",
-      "verified": "已查实",
-      "remark": "正在了解情况",
-      "smuggler": "线下-北京慧康妮安商贸有限公司",
-      "result": "内部处理",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111387",
-      "auditDate": "2026-11-13",
-      "province": "湖北",
-      "city": "武穴",
-      "feedback": "众诚",
-      "batch": "2026-07-17",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，区域沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111388",
-      "auditDate": "2026-11-13",
-      "province": "河南",
-      "city": "新安县",
-      "feedback": "洛水",
-      "batch": "2026-07-30",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，区域内沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111389",
-      "auditDate": "2026-11-13",
-      "province": "湖北",
-      "city": "十堰",
-      "feedback": "骁川",
-      "batch": "2026-08-07",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111690",
-      "auditDate": "2026-11-16",
-      "province": "河南",
-      "city": "周口",
-      "feedback": "空明",
-      "batch": "2026-02-07",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111691",
-      "auditDate": "2026-11-16",
-      "province": "山西",
-      "city": "孝义",
-      "feedback": "白泽",
-      "batch": "2026-07-29",
-      "verified": "已查实",
-      "remark": "省区内部沟通处理（结果同步稽核）",
-      "smuggler": "线下-山西荷美斯食品科技有限公司",
-      "result": "内部处理",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111692",
-      "auditDate": "2026-11-16",
-      "province": "安徽",
-      "city": "",
-      "feedback": "寒客",
-      "batch": "2026-04-04",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈区域经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111693",
-      "auditDate": "2026-11-16",
-      "province": "河北",
-      "city": "邯郸",
-      "feedback": "南柚",
-      "batch": "2026-09-27",
-      "verified": "已查实",
-      "remark": "省区内部沟通处理（结果同步稽核）",
-      "smuggler": "线下-邯郸双茗商贸有限公司",
-      "result": "内部处理",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111694",
-      "auditDate": "2026-11-16",
-      "province": "湖南",
-      "city": "永州",
-      "feedback": "空明",
-      "batch": "2026-06-28",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111695",
-      "auditDate": "2026-11-16",
-      "province": "北京",
-      "city": "",
-      "feedback": "衡森",
-      "batch": "2026-08-21",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111696",
-      "auditDate": "2026-11-16",
-      "province": "河南",
-      "city": "驻马店",
-      "feedback": "空明",
-      "batch": "2026-08-13",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111697",
-      "auditDate": "2026-11-16",
-      "province": "安徽",
-      "city": "宿州萧县",
-      "feedback": "启航",
-      "batch": "2026-06-05",
-      "verified": "已查实",
-      "remark": "正在了解情况",
-      "smuggler": "线下-龚向辉",
-      "result": "内部处理",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111798",
-      "auditDate": "2026-11-17",
-      "province": "河南",
-      "city": "周口太康",
-      "feedback": "空明",
-      "batch": "2026-05-19",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "2026111799",
-      "auditDate": "2026-11-17",
-      "province": "安徽",
-      "city": "",
-      "feedback": "北岸",
-      "batch": "2026-08-26",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "20261117100",
-      "auditDate": "2026-11-17",
-      "province": "山东",
-      "city": "邹城",
-      "feedback": "恒昌",
-      "batch": "2026-08-27",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈省总，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "20261117101",
-      "auditDate": "2026-11-17",
-      "province": "河南",
-      "city": "焦作武陟",
-      "feedback": "艾烽",
-      "batch": "2026-09-27",
-      "verified": "已查实",
-      "remark": "省区内部沟通处理（结果同步稽核）",
-      "smuggler": "线下-荥阳市新妍食品商行",
-      "result": "内部处理",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "20261118102",
-      "auditDate": "2026-11-18",
-      "province": "河南",
-      "city": "新乡",
-      "feedback": "空明",
-      "batch": "2026-03-14",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "20261118103",
-      "auditDate": "2026-11-18",
-      "province": "河南",
-      "city": "周口",
-      "feedback": "空明",
-      "batch": "2026-05-19",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "20261118104",
-      "auditDate": "2026-11-18",
-      "province": "安徽",
-      "city": "泾县",
-      "feedback": "江南景",
-      "batch": "2026-06-27",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，继续收集产品",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "20261120105",
-      "auditDate": "2026-11-20",
-      "province": "安徽",
-      "city": "蒙城",
-      "feedback": "渐学",
-      "batch": "2026-08-11",
-      "verified": "已查实",
-      "remark": "正在了解情况",
-      "smuggler": "线下-河南省灵珠哪吒供应链管理有限公司",
-      "result": "内部处理",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "20261120106",
-      "auditDate": "2026-11-20",
-      "province": "河北",
-      "city": "保定",
-      "feedback": "毛豆",
-      "batch": "2026-08-14",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，省区内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "20261120107",
-      "auditDate": "2026-11-20",
-      "province": "河南",
-      "city": "商丘夏邑",
-      "feedback": "空明",
-      "batch": "2026-08-11",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "20261120108",
-      "auditDate": "2026-11-20",
-      "province": "河南",
-      "city": "周口沈丘",
-      "feedback": "空明",
-      "batch": "2026-07-15",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈销管，区域内部沟通解决",
-      "smuggler": "",
-      "result": "未查实",
-      "penaltyNotice": "",
-      "penaltyImages": []
-    },
-    {
-      "seq": "20261120109",
-      "auditDate": "2026-11-20",
-      "province": "湖北",
-      "city": "武汉",
-      "feedback": "恒远",
-      "batch": "2026-09-08",
-      "verified": "未查实",
-      "remark": "嫌疑客户已反馈城市经理，区域内部沟通解决",
       "smuggler": "",
       "result": "未查实",
       "penaltyNotice": "",
