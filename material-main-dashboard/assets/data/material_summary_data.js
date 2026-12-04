@@ -2,7 +2,7 @@ window.MATERIAL_SUMMARY_DATA = {
   "year": 2026,
   "sourceFile": "2026年物料及设备出库数据汇总.xlsx",
   "sourceSheet": "物料出库明细",
-  "latestCreatedDate": "2026-11-19",
+  "latestCreatedDate": "2026-11-30",
   "months": {
     "1": {
       "amount": 3479643.87,
@@ -95,13 +95,13 @@ window.MATERIAL_SUMMARY_DATA = {
       "cityCount": 241
     },
     "11": {
-      "amount": 743873.8,
-      "amountMom": -0.464029241242793,
-      "topCategory": "铝箔袋",
-      "topAmount": 132870.0,
-      "topShare": 0.17861900768652056,
+      "amount": 1986785.62,
+      "amountMom": 0.43150490881558623,
+      "topCategory": "试吃桌",
+      "topAmount": 383320.0,
+      "topShare": 0.19293475659442572,
       "provinceCount": 30,
-      "cityCount": 224
+      "cityCount": 261
     },
     "12": {
       "amount": 0.0,
